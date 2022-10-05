@@ -1,0 +1,1 @@
+tutaj pojawia sie wszystkie user stories stworzone na podstawie zalozewn i dyskusji
