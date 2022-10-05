@@ -1,0 +1,1 @@
+Tutaj poajwia sie dane o tym co chcemy miec na teraz co chcemyt miec finalnie
