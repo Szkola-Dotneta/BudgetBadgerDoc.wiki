@@ -1,1 +1,0 @@
-Tutaj opiszę kto jest w zespole za co odpowiedzialny
