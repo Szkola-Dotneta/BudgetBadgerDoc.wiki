@@ -1,1 +1,0 @@
-tutaj beda informacje o modelach etc
