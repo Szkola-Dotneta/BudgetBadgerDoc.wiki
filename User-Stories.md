@@ -2,3 +2,8 @@
 * As a user I want to add another household members, because I want to store or expenses together
 * As a user I want to XXX, because I want to XXX
 * As a user I want to XXX, because I want to XXX
+* As a user I want to XXX, because I want to XXX
+* As a user I want to XXX, because I want to XXX
+* As a user I want to XXX, because I want to XXX
+* As a user I want to XXX, because I want to XXX
+* As a user I want to XXX, because I want to XXX
