@@ -1,16 +1,12 @@
 # Business Assumptions
 * The application is designed to simplify the management of the home budget and in general to facilitate the management of money at home. The basic functionality will be the ability to keep accounts of all household income and expenses, broken down into expense categories, types of income and the spender/earner
-***
 * The second key functionality will be budgeting. The application will analyze income and expenses and estimate their size in next periods (possibility to set the period to a week, month, etc.). The user will be able to parameterize estimates or choose a budgeting method (this is where learning these methods comes in, who of us will know what, such as the envelope method)
-***
 * In the application, you can add more modules to facilitate financial matters in the future - these are actually plans when we get to some kind of blocker, or we want to "rest" from the main problems. The application may have such modules as:
-* Shopping organizer - a shopping list that makes it easier to add expenses to the budget later
-* Receipt reader - use of OCR to enter purchase amounts faster
-* Schedule of activities - adding the possibility of a calendar with financial reminders (the application can send notifications such as pay texes or pay for rent)
-* Prioritization of expenses (by the user) and adding an "assistant" that will tell you what expenses can be resigned from in a given month (e.g. subscription to a streaming service) to make the budget tighter
+  * Shopping organizer - a shopping list that makes it easier to add expenses to the budget later
+  * Receipt reader - use of OCR to enter purchase amounts faster
+  * Schedule of activities - adding the possibility of a calendar with financial reminders (the application can send notifications such as pay texes or pay for rent)
+  * Prioritization of expenses (by the user) and adding an "assistant" that will tell you what expenses can be resigned from in a given month (e.g. subscription to a streaming service) to make the budget tighter
 ***
-
-
 # Example of use
 Kasia and Marek live together. They have three bank accounts. Everyone has their own account into which they receive a monthly payment and one joint account to which they save their savings. They share all common expenses (not always evenly; e.g. Marek drives the car mainly, so they share fuel 30/70). They divide each purchase into categories (Food, Chemistry Kasia, Chemistry Marek, Chemistry Common, Fun etc) and settle between each other depending on the category. Thanks to the application, all they have to do is enter Who paid for what and how much, and the application suggests how much money Marek should give to Kasia or Kasia to Marek to be settled.
 
